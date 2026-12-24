@@ -1,6 +1,6 @@
 # uBPF-based Network Intrusion Detection and Prevention Systems Empowered by Machine Learning Algorithms
 
-This repository is based on our paper published in Computer Networks and Proceedings of IEEE International Conference on Computer Communications Workshops.
+This repository is based on our papers published in Computer Networks and Proceedings of IEEE International Conference on Computer Communications Workshops.
 
 ```
 @article{HARA2027112868,
